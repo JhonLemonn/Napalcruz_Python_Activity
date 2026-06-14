@@ -7,7 +7,10 @@ def addItem(item):
 
 
 def insertItem(index, item):
-    myList.insert(index, item)
+    if index > len(myList):
+        printError('Invalid index')
+    else:
+        myList.insert(index, item)
 
 
 def removeItem(item):
