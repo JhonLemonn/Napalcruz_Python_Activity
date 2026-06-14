@@ -76,7 +76,7 @@ while True:
                     case _:
                         list.printError('Invalid Input')
 
-        case 'B':
+        case 'B': 
             while True:
                 os.system('cls')
                 print('-----SET-----')
